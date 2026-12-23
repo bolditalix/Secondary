@@ -1,3 +1,5 @@
+![The Claude icon next to a purple one](Resources/banner.png)
+
 # Secondary
 
 Run two Claude apps on your Mac, each signed in to a different account. Works with most other Chromium and Electron apps too.
