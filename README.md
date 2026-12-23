@@ -2,19 +2,19 @@
 
 # Secondary
 
-Run two Claude apps on your Mac, each signed in to a different account. Works with most other Chromium and Electron apps too.
+Run two Claude apps on your Mac, each signed in to a different account. Should work with most Chromium and Electron apps.
 
-Drag an app onto Secondary, pick a name and icon, and you get a second one with its own account and its own spot in the Dock.
+Drag an app onto Secondary, pick a name and icon, and you get a copy with its own account and its own spot in the dock.
 
-And delete Secondary when you're done, it's that simple.
+And you can delete secondary when you're done, everything will function normally.
 
 ## How it works
 
-Most apps like Claude can keep their data in any folder you point them to. Give one a different folder and it acts like a fresh install, ready for another account.
+Apps can keep their data in any folder you point them to. Give one a different folder and it acts like a fresh install, so you can get two apps with two accounts.
 
-The hard part is the Dock, where both would normally show the same icon. So Secondary makes a tiny app with its own name and icon. When you open it, it takes its spot in the Dock, then turns into the real Claude, pointed at its own folder. macOS keeps the icon it started with.
+Secondary also makes a tiny app that takes its spot in the Dock, then turns into the real Claude, pointed at its own folder. So you can have different icons for your two apps/accounts.
 
-There's no second copy of Claude and nothing in it is changed, so it stays signed by Anthropic, and one update covers both.
+You get two distinct fully functional apps. It's still the same copy of Claude though so it stays signed by Anthropic, so both get any updates.
 
 ## Install
 
