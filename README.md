@@ -4,6 +4,8 @@ Run two Claude apps on your Mac, each signed in to a different account. Works wi
 
 Drag an app onto Secondary, pick a name and icon, and you get a second one with its own account and its own spot in the Dock.
 
+And delete Secondary when you're done, it's that simple.
+
 ## Install
 
 1. [Download Secondary](https://github.com/bolditalix/Secondary/releases/latest/download/Secondary.zip), unzip it, and drag it to Applications.
