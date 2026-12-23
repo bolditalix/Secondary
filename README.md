@@ -8,6 +8,14 @@ Drag an app onto Secondary, pick a name and icon, and you get a second one with 
 
 And delete Secondary when you're done, it's that simple.
 
+## How it works
+
+Most apps like Claude can keep their data in any folder you point them to. Give one a different folder and it acts like a fresh install, ready for another account.
+
+The hard part is the Dock, where both would normally show the same icon. So Secondary makes a tiny app with its own name and icon. When you open it, it takes its spot in the Dock, then turns into the real Claude, pointed at its own folder. macOS keeps the icon it started with.
+
+There's no second copy of Claude and nothing in it is changed, so it stays signed by Anthropic, and one update covers both.
+
 ## Install
 
 1. [Download Secondary](https://github.com/bolditalix/Secondary/releases/latest/download/Secondary.zip), unzip it, and drag it to Applications.
@@ -22,10 +30,6 @@ Needs macOS 13 or later and an administrator account.
 - If an app reopens as the original after an update, quit it and open your second one again.
 - If a new app opens already signed in, it can't keep two accounts apart. Remove it.
 - Keep the original installed. Your second app runs it.
-
-## How it works
-
-Your second app is a tiny launcher with its own icon. It starts the original app with a separate data folder. The original is never copied or modified, so it stays signed and updates normally.
 
 ## Build from source
 
